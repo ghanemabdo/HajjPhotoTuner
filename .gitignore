@@ -1,0 +1,4 @@
+# personal documents - never commit
+images/
+.venv/
+__pycache__/
