@@ -161,6 +161,7 @@ If the portal changes them, update the value in the **"Where it is set"** column
 ## For developers
 Run `python test_tuner.py` to check the size, compression and cropping logic.
 GitHub Actions runs the same test on every push and pull request, on Windows, Mac and Linux, with both Python 3.9 and the newest Python (see `.github/workflows/test.yml`).
+To use Docker instead of a local Python environment, see [README-dev.md](README-dev.md).
 
 ## License
 MIT, see [LICENSE](LICENSE). Anyone may use, change and share this tool.

@@ -1,0 +1,16 @@
+services:
+  # Process ./images -> ./images/upload on your machine.
+  tuner:
+    build: .
+    image: hajj-photo-tuner
+    volumes:
+      - ./images:/app/images
+
+  # Dev shell: the whole repo is mounted, so code edits apply without rebuilding.
+  dev:
+    build: .
+    image: hajj-photo-tuner
+    profiles: [dev]
+    volumes:
+      - .:/app
+    command: python test_tuner.py
